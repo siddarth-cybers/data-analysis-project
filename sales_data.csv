@@ -1,0 +1,13 @@
+Month,Product,Units_Sold,Unit_Price,Revenue
+Jan,Laptop,129,30000,3870000
+Feb,Phone,148,8000,1184000
+Mar,Tablet,193,60000,11580000
+Apr,Headphones,186,15000,2790000
+May,Smartwatch,77,12000,924000
+Jun,Laptop,196,12000,2352000
+Jul,Phone,124,30000,3720000
+Aug,Tablet,77,8000,616000
+Sep,Laptop,133,12000,1596000
+Oct,Phone,155,60000,9300000
+Nov,Headphones,190,15000,2850000
+Dec,Smartwatch,161,8000,1288000
